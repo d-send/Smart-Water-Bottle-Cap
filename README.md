@@ -16,3 +16,5 @@ Smart Water bottle cap for tracking user hydration.
 ![Alt text](https://github.com/d-send/Smart-Water-Bottle-Cap/blob/6ebe424f9172278ab80d4924fc7bb2c7c9c84373/Fusion%20Files/V1_3_1.png)
 
 ![Alt text](https://github.com/d-send/Smart-Water-Bottle-Cap/blob/6ebe424f9172278ab80d4924fc7bb2c7c9c84373/Fusion%20Files/V1_3_4.png)
+
+![Alt text](https://github.com/d-send/Smart-Water-Bottle-Cap/blob/d2e4c82244ff9af4aa3a9bcd42592a91bf3699e5/12.png)
